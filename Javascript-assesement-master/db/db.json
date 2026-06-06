@@ -1,0 +1,173 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "name": "Carlos Admin",
+      "email": "admin@cinebook.com"
+    },
+    {
+      "id": 2,
+      "username": "maria",
+      "password": "user123",
+      "role": "user",
+      "name": "María García",
+      "email": "maria@email.com"
+    },
+    {
+      "id": 3,
+      "username": "pedro",
+      "password": "user123",
+      "role": "user",
+      "name": "Pedro López",
+      "email": "pedro@email.com"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Sala Premium",
+      "capacity": 120,
+      "type": "IMAX",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Sala 3D",
+      "capacity": 80,
+      "type": "3D",
+      "status": "active"
+    },
+    {
+      "name": "Sala Clásica",
+      "capacity": 60,
+      "type": "2D",
+      "status": "active",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "name": "Sala",
+      "capacity": 453,
+      "type": "3D",
+      "status": "active"
+    },
+    {
+      "name": "Sala Clásica 2",
+      "capacity": 123,
+      "type": "IMAX",
+      "status": "inactive",
+      "id": 5
+    }
+  ],
+  "showtimes": [
+    {
+      "id": 1,
+      "movie": "Dune: Part Three",
+      "roomId": 1,
+      "room": "Sala Premium",
+      "date": "2026-06-15",
+      "time": "19:00",
+      "totalCapacity": 120,
+      "availableSeats": 112,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "movie": "Spider-Man: Beyond",
+      "roomId": 2,
+      "room": "Sala 3D",
+      "date": "2026-06-12",
+      "time": "17:30",
+      "totalCapacity": 80,
+      "availableSeats": 72,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "movie": "The Last Comedy",
+      "roomId": 3,
+      "room": "Sala Clásica",
+      "date": "2026-06-10",
+      "time": "21:00",
+      "totalCapacity": 60,
+      "availableSeats": 50,
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "movie": "Midnight Horror",
+      "roomId": 3,
+      "room": "Sala Clásica",
+      "date": "2026-06-08",
+      "time": "23:00",
+      "totalCapacity": 60,
+      "availableSeats": 45,
+      "status": "cancelled"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "userId": 2,
+      "userName": "María García",
+      "showtimeId": 1,
+      "movie": "Dune: Part Three",
+      "showtimeDate": "2026-06-15",
+      "showtimeTime": "19:00",
+      "tickets": 3,
+      "reservationDate": "2026-06-01T10:30:00.000Z",
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "userName": "María García",
+      "showtimeId": 2,
+      "movie": "Spider-Man: Beyond",
+      "showtimeDate": "2026-06-12",
+      "showtimeTime": "17:30",
+      "tickets": 2,
+      "reservationDate": "2026-06-02T14:00:00.000Z",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "userName": "Pedro López",
+      "showtimeId": 1,
+      "movie": "Dune: Part Three",
+      "showtimeDate": "2026-06-15",
+      "showtimeTime": "19:00",
+      "tickets": 2,
+      "reservationDate": "2026-06-03T09:15:00.000Z",
+      "status": "confirmed"
+    },
+    {
+      "userId": 2,
+      "userName": "María García",
+      "showtimeId": 1,
+      "movie": "Dune: Part Three",
+      "showtimeDate": "2026-06-15",
+      "showtimeTime": "19:00",
+      "tickets": 3,
+      "reservationDate": "2026-06-05T23:16:01.356Z",
+      "status": "pending",
+      "id": 4
+    },
+    {
+      "userId": 2,
+      "userName": "María García",
+      "showtimeId": 3,
+      "movie": "The Last Comedy",
+      "showtimeDate": "2026-06-10",
+      "showtimeTime": "21:00",
+      "tickets": 10,
+      "reservationDate": "2026-06-05T23:16:19.790Z",
+      "status": "pending",
+      "id": 5
+    }
+  ]
+}
